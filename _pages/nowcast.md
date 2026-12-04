@@ -5,9 +5,9 @@ permalink: /nowcast/
 author_profile: true
 ---
 
-**Latest estimate, 27 November 2026 at 12:11:** Italy's real GDP in **Q4 2026** is growing by **0.36%** compared with the previous quarter.
-Likely range (80% probability): -0.04% to 0.76%. Compared with a year earlier: 0.84%.
-The estimate is unchanged from last week.
+**Latest estimate, 4 December 2026 at 12:19:** Italy's real GDP in **Q4 2026** is growing by **0.42%** compared with the previous quarter.
+Likely range (80% probability): 0.04% to 0.80%. Compared with a year earlier: 1.02%.
+The estimate is up 0.06 percentage points from last week.
 {: .notice--primary style="font-size: 1.1em !important; line-height: 1.6;"}
 
 <!-- release-update -->
@@ -30,20 +30,27 @@ Each bar shows how much the data published that week moved the nowcast, split by
 <details markdown="1">
 <summary>This week's changes in detail</summary>
 
-The data published this week left the estimate essentially unchanged.
+The data published this week moved the estimate by +0.07 percentage points (surveys +0.05, consumption -0.04, prices & rates +0.03).
 
 ![Contribution of this week's data releases to the change in the nowcast](web_news_week.png)
 
 *Contributions are computed with the model: each group of releases is added in turn and the change in the average nowcast is recorded. Totals can differ from the headline figure, a median, by a few hundredths.*
 
-No new monthly data were published since last week.
+New data published since last week:
+
+- Consumer confidence (Nov 2026): -1.7 points
+- Industrial confidence (Nov 2026): -0.4 points
+- Consumer prices (HICP) (Nov 2026): -0.3% on previous month
+- 1-year Euribor interest rate (Nov 2026): +0.08 percentage points
+- Retail sales (volume) (Oct 2026): -0.1% on previous month
+- Unemployment rate (Oct 2026): +0.10 percentage points
 </details>
 
 ## GDP growth in 2026
 
-**Estimate for 2026 as a whole: 0.87%** (80% range 0.76% to 0.97%), with the data available on 27 November 2026.
+**Estimate for 2026 as a whole: 1.01%** (80% range 0.90% to 1.10%), with the data available on 4 December 2026.
 
-If GDP stayed at its Q3 2026 level for the rest of the year, growth in 2026 would be 0.78% (the carry-over, or *crescita acquisita*, also reported by ISTAT). The nowcast for Q4 2026 adds +0.10 points.
+If GDP stayed at its Q3 2026 level for the rest of the year, growth in 2026 would be 0.90% (the carry-over, or *crescita acquisita*, also reported by ISTAT). The nowcast for Q4 2026 adds +0.11 points.
 
 ![Italy GDP by quarter in 2025 and 2026, with the annual averages](web_annual.png)
 
@@ -98,6 +105,7 @@ Each bar shows how much the data published that week moved the nowcast, by type 
 
 | Estimate made on | Quarter-on-quarter | 80% range | Year-on-year |
 |---|---:|---:|---:|
+| 4 December 2026 | 0.42% | 0.04% to 0.80% | 1.02% |
 | 27 November 2026 | 0.36% | -0.04% to 0.76% | 0.84% |
 | 20 November 2026 | 0.36% | -0.04% to 0.76% | 0.84% |
 | 13 November 2026 | 0.36% | -0.04% to 0.76% | 0.84% |
@@ -116,6 +124,12 @@ Each bar shows how much the data published that week moved the nowcast, by type 
 
 | Week of | Indicator | Data for | Change on previous period |
 |---|---|---|---:|
+| 4 December 2026 | Consumer confidence | Nov 2026 | -1.7 points |
+| 4 December 2026 | Industrial confidence | Nov 2026 | -0.4 points |
+| 4 December 2026 | Consumer prices (HICP) | Nov 2026 | -0.3% on previous month |
+| 4 December 2026 | 1-year Euribor interest rate | Nov 2026 | +0.08 percentage points |
+| 4 December 2026 | Retail sales (volume) | Oct 2026 | -0.1% on previous month |
+| 4 December 2026 | Unemployment rate | Oct 2026 | +0.10 percentage points |
 | 13 November 2026 | Industrial production | Sep 2026 | +1.2% on previous month |
 | 13 November 2026 | Industrial production in Germany | Sep 2026 | +1.3% on previous month |
 | 13 November 2026 | Exports | Sep 2026 | -0.2% on previous month |
@@ -124,7 +138,7 @@ Each bar shows how much the data published that week moved the nowcast, by type 
 | 6 November 2026 | Industrial confidence | Oct 2026 | +0.2 points |
 | 6 November 2026 | Consumer prices (HICP) | Oct 2026 | +1.2% on previous month |
 | 6 November 2026 | 1-year Euribor interest rate | Oct 2026 | -0.01 percentage points |
-| 6 November 2026 | Retail sales (volume) | Sep 2026 | +0.1% on previous month |
+| 6 November 2026 | Retail sales (volume) | Sep 2026 | +0.0% on previous month |
 | 6 November 2026 | Unemployment rate | Sep 2026 | +0.10 percentage points |
 | 6 November 2026 | Real GDP | Q3 2026 | published |
 | 30 October 2026 | Consumer confidence | Sep 2026 | -3.0 points |
@@ -136,6 +150,9 @@ Each bar shows how much the data published that week moved the nowcast, by type 
 
 | Week of | Indicator | Data for | Old value | New value |
 |---|---|---|---:|---:|
+| 4 December 2026 | Retail sales (volume) | Sep 2026 | 4.58 | 4.58 |
+| 4 December 2026 | Unemployment rate | Sep 2026 | 6.30 | 6.40 |
+| 4 December 2026 | Real GDP | Q3 2026 | 4.73 | 4.73 |
 | 27 November 2026 | Consumer confidence | Oct 2026 | -23.30 | -23.20 |
 | 27 November 2026 | Industrial confidence | Oct 2026 | -3.00 | -3.10 |
 | 27 November 2026 | Industrial confidence | Sep 2026 | -3.20 | -3.30 |
@@ -166,4 +183,4 @@ Each bar shows how much the data published that week moved the nowcast, by type 
 
 *IT Now is an independent research project by [Filippo Ferroni](/) (University of Bologna). It is not an official statistic and does not represent the views of any institution. It is not investment advice.*
 
-<small>Page generated automatically on 27 Nov 2026 12:11.</small>
+<small>Page generated automatically on 04 Dec 2026 12:19.</small>
