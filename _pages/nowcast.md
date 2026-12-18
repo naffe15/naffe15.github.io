@@ -5,9 +5,9 @@ permalink: /nowcast/
 author_profile: true
 ---
 
-**Latest estimate, 11 December 2026 at 12:12:** Italy's real GDP in **Q4 2026** is growing by **0.45%** compared with the previous quarter.
-Likely range (80% probability): 0.06% to 0.86%. Compared with a year earlier: 1.05%.
-The estimate is up 0.03 percentage points from last week.
+**Latest estimate, 18 December 2026 at 12:12:** Italy's real GDP in **Q4 2026** is growing by **0.58%** compared with the previous quarter.
+Likely range (80% probability): 0.18% to 1.00%. Compared with a year earlier: 1.18%.
+The estimate is up 0.13 percentage points from last week.
 {: .notice--primary style="font-size: 1.1em !important; line-height: 1.6;"}
 
 <!-- release-update -->
@@ -30,7 +30,7 @@ Each bar shows how much the data published that week moved the nowcast, split by
 <details markdown="1">
 <summary>This week's changes in detail</summary>
 
-The data published this week moved the estimate by +0.02 percentage points (industry +0.02).
+The data published this week moved the estimate by +0.13 percentage points (trade +0.12, revisions +0.01).
 
 ![Contribution of this week's data releases to the change in the nowcast](web_news_week.png)
 
@@ -38,15 +38,15 @@ The data published this week moved the estimate by +0.02 percentage points (indu
 
 New data published since last week:
 
-- Industrial production (Oct 2026): +0.2% on previous month
-- Industrial production in Germany (Oct 2026): -3.3% on previous month
+- Exports (Oct 2026): -0.9% on previous month
+- Imports (Oct 2026): +4.2% on previous month
 </details>
 
 ## GDP growth in 2026
 
-**Estimate for 2026 as a whole: 1.01%** (80% range 0.91% to 1.11%), with the data available on 11 December 2026.
+**Estimate for 2026 as a whole: 1.05%** (80% range 0.94% to 1.15%), with the data available on 18 December 2026.
 
-If GDP stayed at its Q3 2026 level for the rest of the year, growth in 2026 would be 0.90% (the carry-over, or *crescita acquisita*, also reported by ISTAT). The nowcast for Q4 2026 adds +0.12 points.
+If GDP stayed at its Q3 2026 level for the rest of the year, growth in 2026 would be 0.90% (the carry-over, or *crescita acquisita*, also reported by ISTAT). The nowcast for Q4 2026 adds +0.15 points.
 
 ![Italy GDP by quarter in 2025 and 2026, with the annual averages](web_annual.png)
 
@@ -101,6 +101,7 @@ Each bar shows how much the data published that week moved the nowcast, by type 
 
 | Estimate made on | Quarter-on-quarter | 80% range | Year-on-year |
 |---|---:|---:|---:|
+| 18 December 2026 | 0.58% | 0.18% to 1.00% | 1.18% |
 | 11 December 2026 | 0.45% | 0.06% to 0.86% | 1.05% |
 | 4 December 2026 | 0.42% | 0.04% to 0.80% | 1.02% |
 | 27 November 2026 | 0.36% | -0.04% to 0.76% | 0.84% |
@@ -121,6 +122,8 @@ Each bar shows how much the data published that week moved the nowcast, by type 
 
 | Week of | Indicator | Data for | Change on previous period |
 |---|---|---|---:|
+| 18 December 2026 | Exports | Oct 2026 | -0.9% on previous month |
+| 18 December 2026 | Imports | Oct 2026 | +4.2% on previous month |
 | 11 December 2026 | Industrial production | Oct 2026 | +0.2% on previous month |
 | 11 December 2026 | Industrial production in Germany | Oct 2026 | -3.3% on previous month |
 | 4 December 2026 | Consumer confidence | Nov 2026 | -1.7 points |
@@ -131,8 +134,8 @@ Each bar shows how much the data published that week moved the nowcast, by type 
 | 4 December 2026 | Unemployment rate | Oct 2026 | +0.10 percentage points |
 | 13 November 2026 | Industrial production | Sep 2026 | +1.2% on previous month |
 | 13 November 2026 | Industrial production in Germany | Sep 2026 | +1.5% on previous month |
-| 13 November 2026 | Exports | Sep 2026 | -0.2% on previous month |
-| 13 November 2026 | Imports | Sep 2026 | +3.3% on previous month |
+| 13 November 2026 | Exports | Sep 2026 | -0.1% on previous month |
+| 13 November 2026 | Imports | Sep 2026 | +3.9% on previous month |
 | 6 November 2026 | Consumer confidence | Oct 2026 | +0.0 points |
 | 6 November 2026 | Industrial confidence | Oct 2026 | +0.2 points |
 | 6 November 2026 | Consumer prices (HICP) | Oct 2026 | +1.2% on previous month |
@@ -149,6 +152,8 @@ Each bar shows how much the data published that week moved the nowcast, by type 
 
 | Week of | Indicator | Data for | Old value | New value |
 |---|---|---|---:|---:|
+| 18 December 2026 | Exports | Sep 2026 | 10.94 | 10.94 |
+| 18 December 2026 | Imports | Sep 2026 | 10.88 | 10.89 |
 | 11 December 2026 | Industrial production | Sep 2026 | 4.54 | 4.55 |
 | 11 December 2026 | Industrial production in Germany | Sep 2026 | 4.52 | 4.53 |
 | 4 December 2026 | Retail sales (volume) | Sep 2026 | 4.58 | 4.58 |
@@ -184,4 +189,4 @@ Each bar shows how much the data published that week moved the nowcast, by type 
 
 *IT Now is an independent research project by [Filippo Ferroni](/) (University of Bologna). It is not an official statistic and does not represent the views of any institution. It is not investment advice.*
 
-<small>Page generated automatically on 11 Dec 2026 12:12.</small>
+<small>Page generated automatically on 18 Dec 2026 12:12.</small>
